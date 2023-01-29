@@ -18,6 +18,7 @@
 ### Database ER-Diagram 
 
 #### Version 0.1
+<img width="873" alt="Product-ER" src="https://user-images.githubusercontent.com/44703456/215336046-c3334f7b-f595-4ec9-bf68-280643626d33.png">
 
 
 
