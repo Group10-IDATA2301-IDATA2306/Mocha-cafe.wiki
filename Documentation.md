@@ -9,16 +9,24 @@
 <img width="930" alt="Application architecture" src="https://user-images.githubusercontent.com/44703456/215262896-e2860ff9-7513-45bb-a541-ffa6fb14841d.png">
 
 
-### Website Wireframe 
+### Website Wireframes 
 
-#### Version 0.1
+
+#### Homepage - Version 0.1
+<img width="630" alt="Homepage" src="https://user-images.githubusercontent.com/44703456/215499791-b364bede-d99c-45c2-ad01-e7fbf769dd90.png">
+
+
+
+#### Productpage - Version 0.1
+<img width="530" alt="Productpage" src="https://user-images.githubusercontent.com/44703456/215499827-2d05b3c6-b77f-4dae-a411-4918a33f8867.png">
+
 
 
 
 ### Database ER-Diagram 
 
 #### Version 0.1
-<img width="873" alt="Product-ER" src="https://user-images.githubusercontent.com/44703456/215336046-c3334f7b-f595-4ec9-bf68-280643626d33.png">
+<img width="850" alt="Product-ER" src="https://user-images.githubusercontent.com/44703456/215336046-c3334f7b-f595-4ec9-bf68-280643626d33.png">
 
 
 
