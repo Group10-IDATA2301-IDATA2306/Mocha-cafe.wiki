@@ -13,9 +13,10 @@
   * Database implementation
   * Logos
   * Design guidelines
-* New tasks:
-  *
-  *
-  *
+* Summary:
+  * Starting establishing design guidelines 
+  * Suggested database implementation approved
+  * Website animations will not be prioritized
+  * Website layout should be planned by next meeting
 * Comments:
   * 
