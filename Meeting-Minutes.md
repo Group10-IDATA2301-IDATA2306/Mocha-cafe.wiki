@@ -12,6 +12,7 @@
   * System architecture
   * Database implementation
   * Logos
+  * Design guidelines
 * New tasks:
   *
   *
