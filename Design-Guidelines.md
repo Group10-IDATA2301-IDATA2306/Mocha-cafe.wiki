@@ -6,6 +6,9 @@
 
 ### Color Coordination
 
+Main color: White
+Accent color: Green
+
 ### Images and Media
 
 ### Icons
