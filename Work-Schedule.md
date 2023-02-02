@@ -51,10 +51,21 @@ Upon the completion of this project, the course and result of the sprint strateg
 
 ### Issues
 
+The issue-tracker on GitHub will be used for keeping track with, and assign the tasks/issues associated with this project. Each issue will be assigned to one or several group members, which is a convenient way to keeping track of the work which the group members is doing, as well as assigning new tasks to them when needed and appropriate.
+
+Each issue is assigned to a sprint-session, defining the nature and time-period of the issue in question. It is identified through assigning it to a parent <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/milestones?direction=asc&sort=title&state=open">Milestone</a> as well as adding it to one of the three <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/projects?query=is%3Aopen">KanBan tables</a>.
+
+For further defining the scope, jurisdiction, and nature of each issue, the group has created their own <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/labels">labels</a> which further explains the relevance of the issues to certain categories such as _documentation_, _front-end_, _database_, _bug_, and _research_. 
+
 ### Branching
+
+For the development of the source code related to this project, the group uses branches for developing new features, different versions and bug fixes/hot fixes. The main version of the project will be located on the _main_-branch, and other things, such as the implementation of a new feature, will be located on another branch. 
+
+Each group member will be working either alone or in pairs on different branches. When a new feature or something else is completed, tested and accepted by the group members, the branch in question will be merged into the main-branch, thus implementing it into the main version of the source code.
 
 ### Pull Requests
 
+To ensure that each group member is taking part in the process of performing this project, the group will use pull requests when implementing new features. This will result in another group member having to review and approve the changes. The group member responsible for approving a pull request will be assigned by the group as a whole, ensuring that each member is included in all aspects of the project.
 
 ## Communication
 
