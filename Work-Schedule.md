@@ -31,6 +31,12 @@ When needed, the group may arrange meetings more sporadically, where the date is
 
 ## GitHub
 
+GitHub will be used as the main platform for group communications, agile work strategy (sprints) planning, issue-tracking, documentation, as well as storage of source code. Other platforms such as Discord may be used for less important communications. 
+
+The group members as well as the teachers which are to examine the project development and result are all placed in a GitHub organization: <a href="https://github.com/Group10-IDATA2301-IDATA2306">Group-10-IDATA2301-IDATA2306</a>. The project itself will be located in a <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-">repository</a> within this organization.
+
+Issue-tracking and sprint strategies are carried out and accessible through GitHub. There is a project overview for sprints, front-end/IDATA2301 matters, and back-end/IDATA2306 matters, using the <a href="https://github.com/orgs/Group10-IDATA2301-IDATA2306/projects">Projects</a> function in GitHub. These are organized as KanBan tables, and will contain tasks/issues associated to their respective project.
+
 ### Sprints
 
 ### Issues
