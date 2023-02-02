@@ -1,5 +1,7 @@
 # Meeting Minutes
 
+
+
 ### February, 1st. 13:00 - Ankeret C413, NTNU
 
 * Attendance: 
@@ -23,3 +25,28 @@
   * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/15">Pull Request initialization</a>
   * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/14">HTML outline</a>
   * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/13">New Wireframes</a>
+
+### February, 8th. 13:00 - Ankeret C413, NTNU
+
+* Attendance: 
+  * -
+  * -
+  * -
+  * -
+* Agenda:
+  * -
+  * -
+  * -
+  * -
+  * -
+* Summary:
+  * -
+  * -
+  * -
+  * -
+* New issues:
+  * a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/
+  * a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/
+  * a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/
+  * a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/
+  * a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/
