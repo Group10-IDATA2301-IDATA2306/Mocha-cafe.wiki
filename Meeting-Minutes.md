@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-### February, 1st.
+### February, 1st. 13:00 - Ankeret C413, NTNU
 
 * Attendance: 
   * Jørgen Finsveen
