@@ -5,8 +5,7 @@
 * Attendance: 
   * Jørgen Finsveen
   * Petter Edvardsen
-  *
-  *
+  * Even Haslerud
 * Agenda:
   * Wireframes and documentation
   * System architecture
