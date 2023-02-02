@@ -31,13 +31,23 @@ When needed, the group may arrange meetings more sporadically, where the date is
 
 ## GitHub
 
-GitHub will be used as the main platform for group communications, agile work strategy (sprints) planning, issue-tracking, documentation, as well as storage of source code. Other platforms such as Discord may be used for less important communications. 
+GitHub will be used as the main platform for group communications, agile work strategy (sprints) planning, issue-tracking, documentation, as well as storage of source code and version control. Other platforms such as Discord may be used for less important communications. 
 
 The group members as well as the teachers which are to examine the project development and result are all placed in a GitHub organization: <a href="https://github.com/Group10-IDATA2301-IDATA2306">Group-10-IDATA2301-IDATA2306</a>. The project itself will be located in a <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-">repository</a> within this organization.
 
 Issue-tracking and sprint strategies are carried out and accessible through GitHub. There is a project overview for sprints, front-end/IDATA2301 matters, and back-end/IDATA2306 matters, using the <a href="https://github.com/orgs/Group10-IDATA2301-IDATA2306/projects">Projects</a> function in GitHub. These are organized as KanBan tables, and will contain tasks/issues associated to their respective project.
 
+
 ### Sprints
+
+This project implements the agile work strategy called _sprints_. The idea behind this strategy is to divide the project into phases which focuses on different aspects of the project development on the course of the projects lifetime. Each sprint is numbered, and will be associated to achieving a specific goal/milestone such as creating a _minimum viable product_. 
+
+The sprints are defined as milestones in this repository's <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/milestones?direction=asc&sort=title&state=open">Issue-board</a>. It will contain a collection of all sprints, as well as deadlines, overall target, sub-tasks and issues associated to each sprint session respectively. This is the primary organizing of the sprints associated to this project, and the current completion-status can be found here.
+
+The sprints can also be found as a KanBan table in the <a href="https://github.com/orgs/Group10-IDATA2301-IDATA2306/projects/3">projects</a> section. This table will contain a visualization of the issues assigned to each sprint, and wether they are completed or not.
+
+Upon the completion of this project, the course and result of the sprint strategy will be summarized in a <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/wiki/Sprint-Report">Sprint Report</a> on the Wiki-page in the project's repository. 
+
 
 ### Issues
 
