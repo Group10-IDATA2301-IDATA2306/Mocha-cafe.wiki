@@ -17,5 +17,9 @@
   * Suggested database implementation approved
   * Website animations will not be prioritized
   * Website layout should be planned by next meeting
-* Comments:
-  * 
+* New issues:
+  * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/17">Work Schedule completion</a>
+  * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/16">Design Guidelines completion</a>
+  * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/15">Pull Request initialization</a>
+  * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/14">HTML outline</a>
+  * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/13">New Wireframes</a>
