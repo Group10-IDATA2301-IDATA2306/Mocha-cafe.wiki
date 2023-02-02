@@ -58,6 +58,20 @@ Upon the completion of this project, the course and result of the sprint strateg
 
 ## Communication
 
+The group has agreed to use two different ways two communicate, through out the project, which is Github and Discord. These platforms are essential for the group members to maintain an efficient work process and to be able to communicate with the members throughout the project.
+
 ### GitHub
 
+The group members has chosen to use GitHub as a version control to track and manage changes to software code over time. This must be done by creating a structure for the entire project and giving the member more control over the project needs.
+
+**_Sprints_**
+
+On GitHub, group members have created Sprints to complete the set of work necessary to complete the project. It is important that each member of the team defines the requirements, assignees, labels, milestone, and status for each issue created in the Sprint. This is essential to maintain an efficient work process and structure through out the project.
+
+**_Issues_**
+
+The members must create necessary issues for the project in order to keep track of what needs to be done and which issues that have a higher priority at the moment. With this, the group has a good overview of what needs to be done to complete each Sprint.
+
 ### Discord
+
+Discord is the platform where the group members mainly communicate freely to ask about things or other planning for the project.
