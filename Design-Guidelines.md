@@ -3,7 +3,7 @@
 ## Provisions
 
 ### Theme
-The general theme of any website is often based on what the website is for, or what it represents. In this case, the website is an online shop for coffee related products. Elegancy and simplicity was the first thing that came to our minds, but also a bit playful, since coffee is usually not a very serious manner. Since the process of making coffee can be considered by many as an artin itself, as well as a delicate and yet simple process, we wanted to reflect these aspects into the website.<br><br>
+The general theme of any website is often based on what the website is for, or what it represents. In this case, the website is an online shop for coffee related products. Elegancy and simplicity was the first thing that came to our minds, but also a bit playful, since coffee is usually not a very serious manner. Since the process of making coffee can be considered by many as an artin itself, as well as a delicate and yet simple process, we wanted to reflect these aspects into the website.<br>
 
 ### Typography and Fonts
 As the concept of fonts is a crucial aspect for designing any website, it was important to take this into careful consideration for this project. We went with one single font for the whole project, as it is the most clean approach. The first big question was if the font would be _serif_ or _sans serif_. This might seem like a small deal, but in reality is has a big impact on how the complete product looks. Since we wanted to make our website look as clean, simplistic and modern as possible, _sans serif_ seemed like the best fit for this project.<br><br>
