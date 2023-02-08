@@ -28,9 +28,9 @@ All these images shows the product clearly, without many distractions, making it
 
 ### Icons
 
+
 ### Shadows
 Shadows should not be used excessively, making sure the website keeps it minimalism. Only areas that should really stand out will have shadows. The home page can for example feature one of the best selling products, having a shadow around this section. The products in the product section should not have any shadow, which would make it look messy and make the website lose the minimalistic style.
-### Border rounding
 
 ### Border rounding
 The border rounding for elements on the website should be small, but not non-existent. A small border rounding will not take away the elegant feel of the website, but also ensure that it does not give a too serious feel for the user, like a square edge would. A small rounding would also match the given font for the website, making it look more dynamic, since the font has some roundness to it. 
