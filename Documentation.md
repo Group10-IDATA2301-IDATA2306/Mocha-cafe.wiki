@@ -32,4 +32,9 @@
 
 ### UML
 
+#### Use-case Diagram
+
+![image](https://user-images.githubusercontent.com/98737305/217796076-fa5721c9-d8fb-4be7-b0ad-08214bfb1093.png)
+
+
 #### Version 0.1
