@@ -53,3 +53,11 @@
   * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/23">Product-cards</a>
   * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/24">Main-section</a>
   * <a href="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-caf-/issues/25">RWD Enhancement</a>
+
+
+### February, 15th. 13:00 - Ankeret C413, NTNU
+
+* Attendance:
+* Agenda:
+* Summary:
+* New issues:
