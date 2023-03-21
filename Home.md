@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the Mocha-café wiki!
+Welcome to the Mocha Café wiki!
 
 # Background
 
