@@ -30,7 +30,8 @@
 
 
 #### Version 1.0
-<img width="850" alt="Skjermbilde 2023-03-21 kl  15 03 02" src="https://user-images.githubusercontent.com/44703456/226631247-38f4b719-425a-46fb-82d3-bf4029807660.png">
+<img width="850" alt="Skjermbilde 2023-03-21 kl  15 10 18" src="https://user-images.githubusercontent.com/44703456/226632788-9609e20a-a429-4e63-a91e-51eb0273267b.png">
+
 
 
 
