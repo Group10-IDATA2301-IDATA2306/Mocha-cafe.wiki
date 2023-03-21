@@ -29,6 +29,11 @@
 <img width="850" alt="Product-ER" src="https://user-images.githubusercontent.com/44703456/215336046-c3334f7b-f595-4ec9-bf68-280643626d33.png">
 
 
+#### Version 1.0
+<img width="850" alt="Skjermbilde 2023-03-21 kl  15 03 02" src="https://user-images.githubusercontent.com/44703456/226631247-38f4b719-425a-46fb-82d3-bf4029807660.png">
+
+
+
 
 ### UML
 
