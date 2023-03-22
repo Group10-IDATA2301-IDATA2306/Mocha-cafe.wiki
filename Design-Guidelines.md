@@ -1,10 +1,10 @@
 # Design Guidelines
 
 ## Theme
-* Elegant
-* Minimalistic
-* Relaxing
-* Playful
+* Elegant: Stylish and sophisticated 
+* Minimalistic: Simple yet beautiful
+* Relaxing: Calming and not overwhelming 
+* Playful: Not portray the coffee shop as _too_ sophisticated and serious
 
 ## Typography and Fonts
 * Style: Sans Serif
