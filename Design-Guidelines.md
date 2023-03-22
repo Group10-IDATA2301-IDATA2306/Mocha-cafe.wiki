@@ -19,6 +19,7 @@
 
 ## Images
 * Minimalistic
+* Content in focus and without distractions
 * Transparent background for product images
 * High resolution
 * Equal proportions and resolution for images of the same category
