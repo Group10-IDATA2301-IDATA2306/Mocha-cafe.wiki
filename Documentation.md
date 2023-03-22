@@ -38,9 +38,14 @@
 
 ### UML
 
-#### Use-case Diagram
+#### Use-Case Diagram - Version 0.1
 
 ![image](https://user-images.githubusercontent.com/98737305/217796076-fa5721c9-d8fb-4be7-b0ad-08214bfb1093.png)
+
+#### Use-Case Diagram - Version 0.1
+
+<img width="926" alt="Skjermbilde 2023-03-22 kl  12 38 26" src="https://user-images.githubusercontent.com/44703456/226893084-4fbbc985-353d-4bf1-9c33-26e2b591fd57.png">
+
 
 
 #### Version 0.1
