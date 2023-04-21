@@ -1,5 +1,7 @@
 # Sprint Report
 
+Welcome to group 19 sprint report for the period 16.01.2023 to 31.05.2023. In this report, the group will provide an overview of the progress made by the group during these 6 different sprints, including completing tasks, ongoing work, and any challenges encountered. Our group consists of Petter Edvardsen, Even Johan Pereira Haslerud, Jørgen Finsveen and Oskar Lothe. Throughout these sprints, the group have focused on the spring goals for the different sprints, which aligns with the project vision and objectives.
+
 ## Sprint 0
 
 |  Date | 16.01.2023 - 05.02.2023  |
