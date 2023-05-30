@@ -29,9 +29,12 @@
 <img width="850" alt="Product-ER" src="https://user-images.githubusercontent.com/44703456/215336046-c3334f7b-f595-4ec9-bf68-280643626d33.png">
 
 
-#### Version 1.0
+#### Version 0.2
 <img width="850" alt="Skjermbilde 2023-03-21 kl  15 10 18" src="https://user-images.githubusercontent.com/44703456/226632788-9609e20a-a429-4e63-a91e-51eb0273267b.png">
 
+
+#### Version 1.0
+<img width="1376" alt="Skjermbilde 2023-05-30 kl  08 35 39" src="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-cafe/assets/44703456/e162634e-960a-4189-bfca-5f67b50c3fdb">
 
 
 
