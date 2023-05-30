@@ -2,7 +2,7 @@
 ----
 
 ## Homepage 
-<img width="349" alt="home" src="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-cafe/assets/44703456/490a2cde-df80-418b-a64e-bac62fe90c96">
+<img width="700" alt="home" src="https://github.com/Group10-IDATA2301-IDATA2306/Mocha-cafe/assets/44703456/490a2cde-df80-418b-a64e-bac62fe90c96">
 
 
 
