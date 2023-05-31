@@ -8,7 +8,8 @@
 
 ## Typography and Fonts
 * Style: Sans Serif
-* Main font: **Sodo sans** _(Regular 400)_ <a href="https://fonts.google.com/specimen/Josefin+Sans?preview.text=Mocha%20Caf%C3%AA&preview.text_type=custom&category=Sans+Serif,Display,Monospace">Google Fonts</a>
+* Main font: **Sodo sans** _(Regular 400)_
+* Header font: Soda **sans-Bold**
 * Text should be readable for users with reading-related disorders (e.g., dyslexia)
 
 ## Color Coordination
