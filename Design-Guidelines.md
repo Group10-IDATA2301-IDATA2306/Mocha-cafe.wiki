@@ -34,10 +34,9 @@
 ## Shadows
 * Is allowed to some extent
 * Not excessive usage since the website follows a minimalistic theme
-* Product cards should not have any shadows
 
 ## Border Rounding
-* Components and elements in the website should have rounded corners
+* Components and elements in the website should have slighty rounded corners
 * Corners should only have a slight rounding to preserve the website's elegancy theme
 * Rounding should highlight the playfulness of the website
 * Rounding should match the style of the website font
